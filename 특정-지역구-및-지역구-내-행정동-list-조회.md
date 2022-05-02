@@ -1,6 +1,6 @@
 - URI : /district/{districtId} 
 - method : get 
-- 요청값 : params (int)
+- 요청값 : params (int) - districtId(지역구ID) 
   - districtId 
      |districtId| districtName|
      |--| --|
@@ -31,3 +31,46 @@
      |25|중랑구|
 
 - content-type : application/x-www-form-urlencoded
+- success response Message : 
+```
+{
+    "id": 1,
+    "name": "종로구",
+    "totalScore": 97.0,
+    "welfare": 91.2,
+    "medical": 89.0,
+    "activity": 88.0,
+    "transport": 100.0,
+    "convenience": 96.0,
+    "culture": 90.0,
+    "greenery": 88.0,
+    "dongList": [
+        {
+            "id": 1,
+            "name": "창신3동",
+            "totalScore": 92.0,
+            "welfare": 89.0,
+            "medical": 96.0,
+            "activity": 78.0,
+            "transport": 88.0,
+            "convenience": 94.0,
+            "culture": 83.0,
+            "greenery": 98.0,
+            "estates": []
+        },
+        {
+            "id": 2,
+            "name": "창신1동",
+            "totalScore": 87.0,
+            "welfare": 86.0,
+            "medical": 89.0,
+            "activity": 88.0,
+            "transport": 90.0,
+            "convenience": 92.0,
+            "culture": 85.0,
+            "greenery": 92.0,
+            "estates": []
+        }
+    ]
+}
+```
