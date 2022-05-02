@@ -1,4 +1,5 @@
 - URI : /district/{districtId} 
+- 기능 : 특정 지역구 정보 및 해당 지역구 내 행정동 List 정보 조회 
 - method : get 
 - 요청값 : params (int) - districtId(지역구ID) 
   - districtId 
