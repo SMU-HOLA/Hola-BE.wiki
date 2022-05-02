@@ -1,4 +1,5 @@
 ## Main (Ranking)
+- https://github.com/SMU-HOLA/Hola-BE/wiki/main
 
 ## 특정 지역구 정보 및 지역구 내 행정동 list 조회 
 
