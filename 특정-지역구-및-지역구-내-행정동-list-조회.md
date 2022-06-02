@@ -57,7 +57,6 @@
             "convenience": 94.0,
             "culture": 83.0,
             "greenery": 98.0,
-            "estates": []
         },
         {
             "id": 2,
@@ -70,8 +69,8 @@
             "convenience": 92.0,
             "culture": 85.0,
             "greenery": 92.0,
-            "estates": []
         }
     ]
 }
 ```
+<img width="987" alt="image" src="https://user-images.githubusercontent.com/27190617/171591050-46f9ce64-014b-4b72-bce5-6eb82b223a62.png">
